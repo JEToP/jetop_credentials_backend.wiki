@@ -1,2 +1,2 @@
 The database has the following scheme:
-![DD](https://doc-0g-b8-docs.googleusercontent.com/docs/securesc/4v072jr9gbpdj8ujo1fs0j27mtqrc3le/js2t3vroi0pf095h5qijr77euvo6efsa/1603116975000/05358634207141345930/00924713271583137636/1g1F3IPlPfWoK7aWvjYseXTGxy4iLG84K?e=view&authuser=1)
+![DD](https://i.ibb.co/S5sfQZY/Schermata-2020-10-19-alle-16-10-37.png)
