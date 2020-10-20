@@ -1,2 +1,2 @@
 The database has the following scheme:
-![DD](https://i.ibb.co/S5sfQZY/Schermata-2020-10-19-alle-16-10-37.png)
+![DD](https://i.ibb.co/17H33pN/Schermata-2020-10-20-alle-21-14-00.png)
